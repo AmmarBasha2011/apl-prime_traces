@@ -1,20 +1,20 @@
 {
-  "name": "prime_traces",
-  "package": "prime-traces",
-  "version": "1.0.0",
-  "title": "مكتبة prime_traces — مكتبة prime_traces للغة APL للغة APL",
-  "description": "مكتبة prime_traces للغة APL. كلمات عربية للغة APL تلف حزمة prime_traces.",
-  "entry": "prime_traces_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prime-traces"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prime_traces"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prime_traces"
+ "name": "prime_traces",
+ "package": "prime-traces",
+ "version": "1.0.0",
+ "title": "مكتبة prime_traces للغة APL",
+ "description": "مكتبة prime_traces للغة APL. كلمات عربية للغة APL تلف حزمة prime_traces.",
+ "entry": "prime_traces_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prime-traces"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prime_traces"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prime_traces"
 }
