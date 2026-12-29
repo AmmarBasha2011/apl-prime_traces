@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة prime_traces للغة APL
 
 مكتبة prime_traces للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prime_traces`.
